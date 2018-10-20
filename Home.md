@@ -4,6 +4,6 @@ These people are writing our web site:
 
 @interfect
 
-Casey Bowman @casey-bowman
-@heidibikes
-@TheeBuddylee
+* Casey Bowman @casey-bowman
+* @heidibikes
+* @TheeBuddylee
