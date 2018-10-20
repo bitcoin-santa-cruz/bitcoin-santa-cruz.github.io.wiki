@@ -7,4 +7,6 @@ These people are writing our web site:
 * Heidi Fraser [@heidibikes](https://github.com/heidibikes)
 * Buddy Turner [@TheeBuddylee](https://github.com/TheeBuddylee)
 * Austin Coleman [@austinmichaelcoleman](https://github.com/AustinMichaelColeman)
-* Summer Rose [@synterglee](https://github.com/synerglee)
+* Summer Rose [@synerglee](https://github.com/synerglee)
+* Sean Gilligan [@msgilligan][https://github/msgilligan)
+ 
