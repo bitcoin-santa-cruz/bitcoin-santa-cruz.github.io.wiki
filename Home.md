@@ -8,5 +8,5 @@ These people are writing our web site:
 * Buddy Turner [@TheeBuddylee](https://github.com/TheeBuddylee)
 * Austin Coleman [@austinmichaelcoleman](https://github.com/AustinMichaelColeman)
 * Summer Rose [@synerglee](https://github.com/synerglee)
-* Sean Gilligan [@msgilligan](https://github/msgilligan)
+* Sean Gilligan [@msgilligan](https://github.com/msgilligan)
  
